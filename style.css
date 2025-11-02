@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.nav-top {
+    background-color: rgb(11, 13, 120);
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+    color: white;
+    
+}
+h1 {
+    font-family: 'Arial', sans-serif;
+    font-size: 36px;
+    color: ;
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    color: blue;
+}
+
+.nav-bottom {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(7, 7, 7);
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    color: white;
+    /* position: fixed; */
+    /* bottom: 0; */
+    width: 100%;
+}
+
+.nav-bottom  ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    /* overflow: hidden; */
+    color: white;
+}
+
+ul a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+/* create space on the top element that covers bc the whole box*/
+main {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+    background-color: rgb(170, 174, 186);
+    
+}
+
+/* center the box if the display is block */
+.introduction {
+     display: block;
+     justify-content: center;
+     align-items: center;
+     background-color: rgb(255, 255, 255);
+     width: 80%;
+     margin: 0 auto;  /*Horizontal centering*/
+     /* margin-bottom: 0px; */
+     padding: 20px;
+     border: 1px solid rgb(150, 149, 149);
+     box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4); */
+     /* box-shadow: inset -5px -5px 15px rgba(255, 255, 255, 0.4); */
+}
+
+.highlights {
+     display: block;
+     justify-content: center;
+     align-items: center;
+     background-color: rgb(251, 251, 251);
+     width: 80%;
+     margin: 0 auto;
+     margin-top: 50px;
+     padding: 20px;
+     border: 1px solid rgb(150, 149, 149);
+     box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* style the table */
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;  /*To avoid double borders*/
+}
+
+/* Space between cell edges and content */
+th, td {
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    background-color: rgb(120, 95, 95);
+    color: rgb(255, 254, 254);
+}
+
+.speaker {
+     display: block;
+     justify-content: center;
+     align-items: center;
+     background-color: rgb(255, 255, 255);
+     width: 80%;
+     margin: 0 auto;
+     margin-top: 50px;
+     padding: 20px;
+     border: 1px solid rgb(150, 149, 149);
+     box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4); */
+}
+
+p span .person {
+    font-size: 16px;
+}
+
+.contact {
+    display: block;
+     justify-content: center;
+     align-items: center;
+     background-color: rgb(255, 255, 255);
+     width: 80%;
+     margin: 0 auto;
+     margin-top: 50px;
+     padding: 20px;
+     border: 1px solid rgb(150, 149, 149);
+     box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.4);
+}
+
+.info {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    width: 80%;   /*Add width to center div inside div*/
+    margin: 0 auto;
+    /* border: 1px solid black; */
+}
